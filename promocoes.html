@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Promoções | LEANQUIZZ.TECH</title>
+
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="saltar" href="#conteudo">
+        Saltar para o conteúdo principal
+    </a>
+
+    <header>
+
+        <div class="logo">LEANQUIZZ.TECH</div>
+
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="promocoes.html" aria-current="page">Promoções</a></li>
+                <li><a href="empresa.html">Empresa</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+            </ul>
+        </nav>
+
+        <button id="modo-escuro" type="button" aria-pressed="false">
+            Modo escuro
+        </button>
+
+    </header>
+
+    <main id="conteudo">
+
+        <section class="banner">
+
+            <p>OFERTAS EXCLUSIVAS</p>
+
+            <h1>Mais tecnologia. Menos preço.</h1>
+
+            <p>
+                Aproveita as nossas promoções especiais
+                com descontos até 30%.
+            </p>
+
+            <a class="botao" href="#ofertas">
+                Descobrir ofertas
+            </a>
+
+        </section>
+
+        <section id="ofertas">
+
+            <h2>Produtos em promoção</h2>
+
+            <div class="grelha">
+
+                <article class="cartao produto">
+
+                    <span class="desconto">Desconto de 20%</span>
+
+                    <img src="imagens/computador.jpg"
+                         alt="Computador de secretária Gaming">
+
+                    <h3>Computador Gaming</h3>
+
+                    <p>Intel Core i7, 16 GB RAM e SSD de 1 TB.</p>
+
+                    <p class="preco-antigo">
+                        Antes: <del>899,99 €</del>
+                    </p>
+
+                    <p class="preco">719,99 €</p>
+
+                    <a class="botao" href="contactos.html">
+                        Consultar oferta do computador
+                    </a>
+
+                </article>
+
+                <article class="cartao produto">
+
+                    <span class="desconto">Desconto de 15%</span>
+
+                    <img src="imagens/portatil.jpg"
+                         alt="Computador portátil">
+
+                    <h3>Portátil Pro</h3>
+
+                    <p>Intel Core i5, 16 GB RAM e SSD de 512 GB.</p>
+
+                    <p class="preco-antigo">
+                        Antes: <del>699,99 €</del>
+                    </p>
+
+                    <p class="preco">594,99 €</p>
+
+                    <a class="botao" href="contactos.html">
+                        Consultar oferta do portátil
+                    </a>
+
+                </article>
+
+                <article class="cartao produto">
+
+                    <span class="desconto">Desconto de 10%</span>
+
+                    <img src="imagens/smartphone.jpg"
+                         alt="Smartphone">
+
+                    <h3>Smartphone Pro</h3>
+
+                    <p>128 GB de armazenamento e ligação 5G.</p>
+
+                    <p class="preco-antigo">
+                        Antes: <del>499,99 €</del>
+                    </p>
+
+                    <p class="preco">449,99 €</p>
+
+                    <a class="botao" href="contactos.html">
+                        Consultar oferta do smartphone
+                    </a>
+
+                </article>
+
+                <article class="cartao produto">
+
+                    <span class="desconto">Desconto de 30%</span>
+
+                    <img src="imagens/acessorios.jpg"
+                         alt="Acessórios de informática">
+
+                    <h3>Acessórios Premium</h3>
+
+                    <p>Acessórios para trabalho e entretenimento.</p>
+
+                    <p class="preco-antigo">
+                        Antes: <del>79,99 €</del>
+                    </p>
+
+                    <p class="preco">55,99 €</p>
+
+                    <a class="botao" href="contactos.html">
+                        Consultar oferta dos acessórios
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>Tabela de descontos</h2>
+
+            <div class="tabela-responsiva"
+                 tabindex="0"
+                 role="region"
+                 aria-label="Tabela de descontos">
+
+                <table>
+
+                    <caption>Comparação de preços promocionais</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Produto</th>
+                            <th scope="col">Preço original</th>
+                            <th scope="col">Desconto</th>
+                            <th scope="col">Preço final</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <th scope="row">Computador Gaming</th>
+                            <td>899,99 €</td>
+                            <td>20%</td>
+                            <td>719,99 €</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Portátil Pro</th>
+                            <td>699,99 €</td>
+                            <td>15%</td>
+                            <td>594,99 €</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Smartphone Pro</th>
+                            <td>499,99 €</td>
+                            <td>10%</td>
+                            <td>449,99 €</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Acessórios Premium</th>
+                            <td>79,99 €</td>
+                            <td>30%</td>
+                            <td>55,99 €</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <section class="promocao">
+
+            <h2>Descobre mais tecnologia</h2>
+
+            <p>Consulta o nosso catálogo completo.</p>
+
+            <a class="botao" href="produtos.html">
+                Ver todos os produtos
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>LEANQUIZZ.TECH</p>
+
+        <p>Tecnologia ao alcance de todos.</p>
+
+        <p>
+            <a href="acessibilidade.html">
+                Declaração de acessibilidade
+            </a>
+        </p>
+
+        <p>&copy; 2026 LEANQUIZZ.TECH. Todos os direitos reservados.</p>
+
+    </footer>
+
+</body>
+
+</html>

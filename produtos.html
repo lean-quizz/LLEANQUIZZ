@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Catálogo de produtos de informática da LEANQUIZZ.TECH.">
+
+    <title>Produtos | LEANQUIZZ.TECH</title>
+
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="saltar" href="#conteudo">
+        Saltar para o conteúdo principal
+    </a>
+
+    <header>
+
+        <div class="logo">LEANQUIZZ.TECH</div>
+
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html" aria-current="page">Produtos</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="promocoes.html">Promoções</a></li>
+                <li><a href="empresa.html">Empresa</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+            </ul>
+        </nav>
+
+        <button id="modo-escuro" type="button" aria-pressed="false">
+            Modo escuro
+        </button>
+
+    </header>
+
+    <main id="conteudo">
+
+        <section class="banner">
+
+            <p>CATÁLOGO DE TECNOLOGIA</p>
+
+            <h1>Encontra a tecnologia ideal.</h1>
+
+            <p>
+                Descobre os nossos computadores, smartphones,
+                componentes e acessórios.
+            </p>
+
+            <a class="botao" href="#catalogo">
+                Ver catálogo
+            </a>
+
+        </section>
+
+        <section id="catalogo">
+
+            <h2>Explora os nossos produtos</h2>
+
+            <nav class="menu-categorias" aria-label="Categorias de produtos">
+
+                <a href="#computadores">Computadores</a>
+                <a href="#portateis">Portáteis</a>
+                <a href="#smartphones">Smartphones</a>
+                <a href="#monitores">Monitores</a>
+                <a href="#componentes">Componentes</a>
+                <a href="#acessorios">Acessórios</a>
+
+            </nav>
+
+            <div class="grelha">
+
+                <article class="cartao produto" id="computadores">
+
+                    <img src="imagens/computador.jpg"
+                         alt="Computador de secretária">
+
+                    <h3>Computador Gaming</h3>
+
+                    <p>Intel Core i7, 16 GB RAM e SSD de 1 TB.</p>
+
+                    <p class="preco">899,99 €</p>
+
+                    <a class="botao" href="contactos.html">
+                        Consultar computador Gaming
+                    </a>
+
+                </article>
+
+                <article class="cartao produto" id="portateis">
+
+                    <img src="imagens/portatil.jpg"
+                         alt="Computador portátil">
+
+                    <h3>Portátil Pro</h3>
+
+                    <p>Intel Core i5, 16 GB RAM e SSD de 512 GB.</p>
+
+                    <p class="preco">699,99 €</p>
+
+                    <a class="botao" href="contactos.html">
+                        Consultar portátil Pro
+                    </a>
+
+                </article>
+
+                <article class="cartao produto" id="smartphones">
+
+                    <img src="imagens/smartphone.jpg"
+                         alt="Smartphone">
+
+                    <h3>Smartphone Pro</h3>
+
+                    <p>128 GB de armazenamento e ligação 5G.</p>
+
+                    <p class="preco">499,99 €</p>
+
+                    <a class="botao" href="contactos.html">
+                        Consultar smartphone Pro
+                    </a>
+
+                </article>
+
+                <article class="cartao produto" id="monitores">
+
+                    <img src="imagens/monitor.jpg"
+                         alt="Monitor de computador">
+
+                    <h3>Monitor Gaming</h3>
+
+                    <p>27 polegadas, resolução Full HD e 144 Hz.</p>
+
+                    <p class="preco">229,99 €</p>
+
+                    <a class="botao" href="contactos.html">
+                        Consultar monitor Gaming
+                    </a>
+
+                </article>
+
+                <article class="cartao produto" id="componentes">
+
+                    <img src="imagens/grafica.jpg"
+                         alt="Placa gráfica para computador">
+
+                    <h3>Placa Gráfica RTX</h3>
+
+                    <p>8 GB de memória dedicada para jogos.</p>
+
+                    <p class="preco">349,99 €</p>
+
+                    <a class="botao" href="contactos.html">
+                        Consultar placa gráfica RTX
+                    </a>
+
+                </article>
+
+                <article class="cartao produto" id="acessorios">
+
+                    <img src="imagens/acessorios.jpg"
+                         alt="Acessórios de informática">
+
+                    <h3>Acessórios Premium</h3>
+
+                    <p>Acessórios para trabalho e entretenimento.</p>
+
+                    <p class="preco">79,99 €</p>
+
+                    <a class="botao" href="contactos.html">
+                        Consultar acessórios Premium
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>Tabela de produtos e preços</h2>
+
+            <div class="tabela-responsiva"
+                 tabindex="0"
+                 role="region"
+                 aria-label="Tabela de preços dos produtos">
+
+                <table>
+
+                    <caption>
+                        Catálogo geral da LEANQUIZZ.TECH
+                    </caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Produto</th>
+                            <th scope="col">Categoria</th>
+                            <th scope="col">Características</th>
+                            <th scope="col">Preço</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <th scope="row">Computador Gaming</th>
+                            <td>Computadores</td>
+                            <td>Intel i7, 16 GB RAM, 1 TB SSD</td>
+                            <td>899,99 €</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Portátil Pro</th>
+                            <td>Portáteis</td>
+                            <td>Intel i5, 16 GB RAM, 512 GB SSD</td>
+                            <td>699,99 €</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Smartphone Pro</th>
+                            <td>Smartphones</td>
+                            <td>128 GB, 5G</td>
+                            <td>499,99 €</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Monitor Gaming</th>
+                            <td>Monitores</td>
+                            <td>27 polegadas, 144 Hz</td>
+                            <td>229,99 €</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Placa Gráfica RTX</th>
+                            <td>Componentes</td>
+                            <td>8 GB de memória</td>
+                            <td>349,99 €</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Acessórios Premium</th>
+                            <td>Acessórios</td>
+                            <td>Trabalho e entretenimento</td>
+                            <td>79,99 €</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>LEANQUIZZ.TECH</p>
+
+        <p>Tecnologia ao alcance de todos.</p>
+
+        <p>
+            <a href="acessibilidade.html">
+                Declaração de acessibilidade
+            </a>
+        </p>
+
+        <p>&copy; 2026 LEANQUIZZ.TECH. Todos os direitos reservados.</p>
+
+    </footer>
+
+</body>
+
+</html>

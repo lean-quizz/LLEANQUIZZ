@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contacta a equipa da LEANQUIZZ.TECH.">
+
+    <title>Contactos | LEANQUIZZ.TECH</title>
+
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="saltar" href="#conteudo">
+        Saltar para o conteúdo principal
+    </a>
+
+    <header>
+
+        <div class="logo">LEANQUIZZ.TECH</div>
+
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="promocoes.html">Promoções</a></li>
+                <li><a href="empresa.html">Empresa</a></li>
+                <li><a href="contactos.html" aria-current="page">Contactos</a></li>
+            </ul>
+        </nav>
+
+        <button id="modo-escuro" type="button" aria-pressed="false">
+            Modo escuro
+        </button>
+
+    </header>
+
+    <main id="conteudo">
+
+        <section class="banner">
+
+            <p>ESTAMOS AQUI PARA AJUDAR</p>
+
+            <h1>Vamos conversar.</h1>
+
+            <p>
+                Tens dúvidas sobre os nossos produtos ou serviços?
+                Entra em contacto connosco.
+            </p>
+
+            <a class="botao" href="#formulario">
+                Enviar mensagem
+            </a>
+
+        </section>
+
+        <section>
+
+            <h2>Os nossos contactos</h2>
+
+            <div class="grelha">
+
+                <article class="cartao">
+
+                    <h3>Telefone</h3>
+
+                    <p>A definir</p>
+
+                </article>
+
+                <article class="cartao">
+
+                    <h3>Email</h3>
+
+                    <p>contacto@leanquizz.example</p>
+
+                </article>
+
+                <article class="cartao">
+
+                    <h3>Localização</h3>
+
+                    <p>Portugal</p>
+
+                </article>
+
+                <article class="cartao">
+
+                    <h3>Horário</h3>
+
+                    <p>Segunda a sexta-feira</p>
+
+                    <p>09:00 - 18:00</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="formulario">
+
+            <h2>Formulário de contacto</h2>
+
+            <form id="form-contacto">
+
+                <p class="aviso-formulario">
+                    Os campos assinalados com * são obrigatórios.
+                    Este formulário é demonstrativo.
+                </p>
+
+                <label for="nome">Nome completo *</label>
+
+                <input type="text"
+                       id="nome"
+                       name="nome"
+                       autocomplete="name"
+                       required>
+
+                <label for="email">Email *</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       autocomplete="email"
+                       required>
+
+                <label for="telefone">Telefone (opcional)</label>
+
+                <input type="tel"
+                       id="telefone"
+                       name="telefone"
+                       autocomplete="tel">
+
+                <label for="assunto">Assunto *</label>
+
+                <select id="assunto" name="assunto" required>
+
+                    <option value="">Seleciona um assunto</option>
+
+                    <option value="produtos">Produtos</option>
+
+                    <option value="servicos">Serviços técnicos</option>
+
+                    <option value="promocoes">Promoções</option>
+
+                    <option value="orcamento">Pedido de orçamento</option>
+
+                    <option value="acessibilidade">Acessibilidade</option>
+
+                    <option value="outro">Outro assunto</option>
+
+                </select>
+
+                <label for="mensagem">Mensagem *</label>
+
+                <textarea id="mensagem"
+                          name="mensagem"
+                          rows="6"
+                          required></textarea>
+
+                <button type="submit">
+                    Enviar mensagem
+                </button>
+
+                <p id="estado-formulario" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <section>
+
+            <h2>Horário de funcionamento</h2>
+
+            <div class="tabela-responsiva"
+                 tabindex="0"
+                 role="region"
+                 aria-label="Horário de funcionamento">
+
+                <table>
+
+                    <caption>Horário de atendimento</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Dia</th>
+                            <th scope="col">Abertura</th>
+                            <th scope="col">Encerramento</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <th scope="row">Segunda a sexta</th>
+                            <td>09:00</td>
+                            <td>18:00</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Sábado</th>
+                            <td>10:00</td>
+                            <td>13:00</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Domingo</th>
+                            <td colspan="2">Encerrado</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>LEANQUIZZ.TECH</p>
+
+        <p>Tecnologia ao alcance de todos.</p>
+
+        <p>
+            <a href="acessibilidade.html">
+                Declaração de acessibilidade
+            </a>
+        </p>
+
+        <p>&copy; 2026 LEANQUIZZ.TECH. Todos os direitos reservados.</p>
+
+    </footer>
+
+</body>
+
+</html>
